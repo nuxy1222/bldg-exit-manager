@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>受付 退室札</title>
+    <link rel="stylesheet" href="/common.css" />
+  </head>
+  <body class="reception-body">
+    <main class="page-shell reception-shell">
+      <header class="reception-header">
+        <div class="reception-header-main">
+          <h1>退室札</h1>
+          <div class="reception-header-sub" id="clockPill">現在時刻: -</div>
+        </div>
+        <div class="reception-header-actions">
+          <div class="pill" id="operatorPill">操作名: -</div>
+          <button id="refreshButton" class="neutral-btn" type="button">再読込</button>
+          <button id="logoutButton" class="secondary-btn" type="button">ログアウト</button>
+        </div>
+      </header>
+
+      <div id="messageBox"></div>
+      <div id="bannerBox"></div>
+
+      <section class="tag-board-wrap">
+        <section id="receptionGrid" class="reception-board"></section>
+      </section>
+    </main>
+
+    <script src="/common.js"></script>
+    <script src="/reception.js"></script>
+  </body>
+</html>

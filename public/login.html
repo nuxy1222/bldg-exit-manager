@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>退室管理ログイン</title>
+    <link rel="stylesheet" href="/common.css" />
+  </head>
+  <body>
+    <main class="login-shell">
+      <section class="login-card">
+        <h1>退室管理システム</h1>
+        <p>
+          受付タブレット用と管理者用のログインを切り替えられます。<br />
+          受付では団体札の切り替え、管理者では外部からの修正と履歴確認ができます。
+        </p>
+
+        <div id="messageBox"></div>
+
+        <form id="loginForm" class="form-grid">
+          <div class="field">
+            <label for="role">ログイン区分</label>
+            <select id="role" name="role">
+              <option value="tablet">受付端末</option>
+              <option value="admin">管理者</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="displayName">表示名</label>
+            <input id="displayName" name="displayName" type="text" value="受付タブレット" maxlength="40" />
+            <div class="helper">履歴に残る操作名です。例: 受付タブレット / 総務 山田</div>
+          </div>
+
+          <div class="field">
+            <label for="password">パスワード</label>
+            <input id="password" name="password" type="password" autocomplete="current-password" required />
+          </div>
+
+          <button id="submitButton" type="submit" class="primary-btn">ログイン</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="/common.js"></script>
+    <script src="/login.js"></script>
+  </body>
+</html>

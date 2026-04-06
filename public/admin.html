@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>管理画面</title>
+    <link rel="stylesheet" href="/common.css" />
+  </head>
+  <body>
+    <main class="page-shell section-stack">
+      <header class="topbar">
+        <div class="topbar-title">
+          <h1>退室管理 管理画面</h1>
+          <p>現在状態、外部からの変更、履歴確認、22時通知テスト送信を行います。</p>
+        </div>
+        <div class="topbar-actions">
+          <div class="pill" id="adminPill">管理者: -</div>
+          <button id="refreshButton" class="neutral-btn" type="button">再読込</button>
+          <button id="testNotificationButton" class="danger-btn" type="button">通知テスト</button>
+          <button id="logoutButton" class="secondary-btn" type="button">ログアウト</button>
+        </div>
+      </header>
+
+      <div id="messageBox"></div>
+      <div id="bannerBox"></div>
+
+      <section id="summaryStats" class="stats-grid"></section>
+
+      <section class="card">
+        <h2>現在状態の変更</h2>
+        <p class="helper">外からでも白 / 赤を明示的に切り替えられます。変更内容は履歴に残ります。</p>
+        <div id="adminGrid" class="grid status-grid"></div>
+      </section>
+
+      <section class="card">
+        <h2>直近の変更履歴</h2>
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>日時</th>
+                <th>団体</th>
+                <th>変更</th>
+                <th>操作者</th>
+                <th>メモ</th>
+              </tr>
+            </thead>
+            <tbody id="logsBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="/common.js"></script>
+    <script src="/admin.js"></script>
+  </body>
+</html>
